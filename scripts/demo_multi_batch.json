@@ -1,0 +1,18 @@
+{
+  "pods": [
+    {"name": "wa-0", "workload": "wa", "volume_id": "va0", "source_node": "n1", "target_node": "n2"},
+    {"name": "wa-1", "workload": "wa", "volume_id": "va1", "source_node": "n1", "target_node": "n3"},
+    {"name": "wb-0", "workload": "wb", "volume_id": "vb0", "source_node": "n2", "target_node": "n1"},
+    {"name": "wc-0", "workload": "wc", "volume_id": "vc0", "source_node": "n3", "target_node": "n2"}
+  ],
+  "nodes": [
+    {"name": "n1", "mount_capacity": 3, "other_volume_count": 1},
+    {"name": "n2", "mount_capacity": 3, "other_volume_count": 0},
+    {"name": "n3", "mount_capacity": 2, "other_volume_count": 1}
+  ],
+  "workloads": [
+    {"name": "wa", "current_ready": 2, "min_ready": 1},
+    {"name": "wb", "current_ready": 1, "min_ready": 0},
+    {"name": "wc", "current_ready": 1, "min_ready": 0}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "pods": [
+    {"name": "db-a-0", "workload": "db-a", "volume_id": "vol-a0", "source_node": "node-1", "target_node": "node-2"},
+    {"name": "db-b-0", "workload": "db-b", "volume_id": "vol-b0", "source_node": "node-2", "target_node": "node-1"}
+  ],
+  "nodes": [
+    {"name": "node-1", "mount_capacity": 1, "other_volume_count": 0},
+    {"name": "node-2", "mount_capacity": 1, "other_volume_count": 0}
+  ],
+  "workloads": [
+    {"name": "db-a", "current_ready": 1, "min_ready": 0},
+    {"name": "db-b", "current_ready": 1, "min_ready": 0}
+  ]
+}
