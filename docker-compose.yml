@@ -1,11 +1,16 @@
 services:
   migration-planner:
     build: .
-    image: volume-migration-planner:1.0.0
+    image: volume-migration-planner:1.1.0
     container_name: volume-migration-planner
     ports:
       - "8000:8000"
     restart: unless-stopped
+    environment:
+      # 演练用“容器内目录模拟卷”的根目录；配合下方命名卷，重启后目录仍可 inspected。
+      VOLUME_DRILL_ROOT: /var/lib/volume-drill
+    volumes:
+      - drill-data:/var/lib/volume-drill
     healthcheck:
       test:
         [
@@ -18,3 +23,6 @@ services:
       timeout: 5s
       retries: 3
       start_period: 10s
+
+volumes:
+  drill-data:

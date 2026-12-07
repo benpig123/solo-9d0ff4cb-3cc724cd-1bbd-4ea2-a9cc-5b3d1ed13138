@@ -1,0 +1,25 @@
+{
+  "pods": [
+    {
+      "name": "drill-data-0",
+      "workload": "wa",
+      "volume_id": "vol-data",
+      "source_node": "node-1",
+      "target_node": "node-2"
+    },
+    {
+      "name": "drill-data-1",
+      "workload": "wa",
+      "volume_id": "vol-data-x",
+      "source_node": "node-2",
+      "target_node": "node-1"
+    }
+  ],
+  "nodes": [
+    {"name": "node-1", "mount_capacity": 1, "other_volume_count": 0},
+    {"name": "node-2", "mount_capacity": 1, "other_volume_count": 0}
+  ],
+  "workloads": [
+    {"name": "wa", "current_ready": 2, "min_ready": 0}
+  ]
+}
